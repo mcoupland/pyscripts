@@ -1,2 +1,4 @@
-# pyMedia
-Simple py script for duplicate images
+# pyscripts
+Simple python scripts
+dedupe images by hash
+simple webserver for RaspberryPi
